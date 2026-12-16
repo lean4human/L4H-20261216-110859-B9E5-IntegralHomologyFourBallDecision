@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "7be26feb1fc7f8464c9f723c7fd1ed54829d57241a48fca9a082675a083171d1",
-      "source": {
-        "revision": "6c66d127ad0458b2282ec4590a0fc2f0633daf11",
-        "path": "README.md",
-        "sha256": "494dd29f872581cc09fcb6636b69ff5c4368fe8ec49b53f2fa553ffa4639be0d",
-        "authors": [
-          "Open Problem Garden (rybu)"
-        ],
-        "locator": "Open Problem Garden, node 37145, Problem, integer coefficients",
-        "prior_credit": "The Garden records this folklore question. Its example using Rokhlin's invariant specifies the smooth interpretation."
-      },
       "reading": {
         "en": {
           "statement": "Is there an algorithm that decides whether a given triangulated integral homology three-sphere bounds a smooth integral homology four-ball?",
@@ -35,7 +23,43 @@
           "title": "整数同调四球填充的可判定性",
           "value": "可计算不变量能否恰好识别整数同调配边群的零元？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Unused vertices and repeated faces do not change the underlying space. A total test can return arbitrary answers on invalid codes. Validity of the promise is decidable by link tests and finite simplicial homology.",
+        "correspondence": {
+          "conclusion": "The same total predicate must decide every promised input correctly.",
+          "correspondence": "An effective complete set of invariants with a terminating decision rule yields the predicate. Conversely its truth value itself is a computable invariant because the boundary condition depends only on the underlying three-manifold. An enumeration of possible fillings only detects positive cases.",
+          "definitions": "A vertex count and a list of finite faces represent their union in barycentric coordinates. The homology pattern requires a free module of rank one in the listed degrees and a zero module elsewhere. The coefficient ring is ℤ in both the input and filling.",
+          "hypotheses": "Use ordinary singular homology with integral coefficients. Input a finite triangulation of a closed three-manifold. A filling must be compact, smooth and have precisely the given boundary.",
+          "reviewer": "site-review-G2SghggnIwdYFpGHCZvvqI0gQ6wnCAi1wPRtjjgSDCU",
+          "scope": "A homeomorphism of the closed three-dimensional boundary to the given space suffices by uniqueness of smoothing in dimension three. Both spaces are unoriented here. A connected filling with sphere boundary and point homology over the chosen ring is orientable, by the relative top homology sequence. One can choose its orientation to match the boundary.",
+          "source_statement": "Is there an algorithm that decides whether a given triangulated integral homology three-sphere bounds a smooth integral homology four-ball?"
+        },
+        "dependencies": "Mathlib singular homology with module coefficients, smooth manifolds with boundary and topological spaces. Use computable predicates on a natural number paired with nested lists of natural numbers.",
+        "domains": "Use ordinary singular homology with integral coefficients. Input a finite triangulation of a closed three-manifold. A filling must be compact, smooth and have precisely the given boundary.",
+        "evidence": {
+          "audit_sha256": "01b93d665863f9875c00aed0aeb1b7d37e7375478598b3156f1aeb5b70fd3827",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7759f4961f6d5c055fdb14043030139a06c543d21a32f4e9634d11d5aac8c663"
+        },
+        "nonvacuity": "The boundary of the four-simplex has sphere homology and bounds a standard smooth ball.",
+        "preparer": "site-publication-6c66d127ad0458b2282ec4590a0fc2f0633daf11",
+        "reviewer": "site-review-G2SghggnIwdYFpGHCZvvqI0gQ6wnCAi1wPRtjjgSDCU",
+        "source_sha256": "494dd29f872581cc09fcb6636b69ff5c4368fe8ec49b53f2fa553ffa4639be0d",
+        "target_digest": "7be26feb1fc7f8464c9f723c7fd1ed54829d57241a48fca9a082675a083171d1"
+      },
+      "source": {
+        "authors": [
+          "Open Problem Garden (rybu)"
+        ],
+        "locator": "Open Problem Garden, node 37145, Problem, integer coefficients",
+        "path": "README.md",
+        "prior_credit": "The Garden records this folklore question. Its example using Rokhlin's invariant specifies the smooth interpretation.",
+        "revision": "6c66d127ad0458b2282ec4590a0fc2f0633daf11",
+        "sha256": "494dd29f872581cc09fcb6636b69ff5c4368fe8ec49b53f2fa553ffa4639be0d"
+      },
+      "state": "ready",
+      "target_digest": "7be26feb1fc7f8464c9f723c7fd1ed54829d57241a48fca9a082675a083171d1"
     }
   }
 }
