@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110859-B9E5-IntegralHomologyFourBallDecision",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7be26feb1fc7f8464c9f723c7fd1ed54829d57241a48fca9a082675a083171d1",
+      "source": {
+        "revision": "6c66d127ad0458b2282ec4590a0fc2f0633daf11",
+        "path": "README.md",
+        "sha256": "494dd29f872581cc09fcb6636b69ff5c4368fe8ec49b53f2fa553ffa4639be0d",
+        "authors": [
+          "Open Problem Garden (rybu)"
+        ],
+        "locator": "Open Problem Garden, node 37145, Problem, integer coefficients",
+        "prior_credit": "The Garden records this folklore question. Its example using Rokhlin's invariant specifies the smooth interpretation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there an algorithm that decides whether a given triangulated integral homology three-sphere bounds a smooth integral homology four-ball?",
+          "title": "Deciding smooth integral homology ball fillings",
+          "value": "Can a computable invariant detect exactly the zero class in integral homology cobordism?"
+        },
+        "zh": {
+          "statement": "给定一个整数同调三球面的有限三角剖分，是否有算法判定它能否作为某个光滑整数同调四球的边界？",
+          "title": "整数同调四球填充的可判定性",
+          "value": "可计算不变量能否恰好识别整数同调配边群的零元？"
+        }
+      }
+    }
+  }
 }
